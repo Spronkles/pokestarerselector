@@ -171,7 +171,7 @@ async function startDraw() {
     }
     if (i > 0) message.textContent = `Option ${i + 1} is spinning…`;
     await cycleSlot(slots[i], durations[i]);
-    if (i < 2) await new Promise(resolve => setTimeout(resolve, 450));
+    await new Promise(resolve => setTimeout(resolve, 700));
   }
 
   spinning = false;
