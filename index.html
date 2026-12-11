@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172b46">
+<meta name="description" content="A Pokémon starter selector for your tabletop adventure.">
+<title>Starter Selector</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <p class="eyebrow">A D&D Pokémon starter draft</p>
+    <h1>STARTER SELECTOR</h1>
+    <p class="subtitle">Three partners. Three chances. Choose your favorite.</p>
+  </header>
+
+  <section class="machine" aria-label="Pokémon starter selection machine">
+    <div class="slots" id="slots">
+      <article class="slot" data-slot="0">
+        <div class="slot-label">OPTION 1</div>
+        <div class="portrait"><img alt="" /></div>
+        <div class="pokemon-name">READY?</div>
+        <div class="types"></div>
+        <div class="slot-status">Waiting</div>
+      </article>
+      <article class="slot" data-slot="1">
+        <div class="slot-label">OPTION 2</div>
+        <div class="portrait"><img alt="" /></div>
+        <div class="pokemon-name">READY?</div>
+        <div class="types"></div>
+        <div class="slot-status">Waiting</div>
+      </article>
+      <article class="slot" data-slot="2">
+        <div class="slot-label">OPTION 3</div>
+        <div class="portrait"><img alt="" /></div>
+        <div class="pokemon-name">READY?</div>
+        <div class="types"></div>
+        <div class="slot-status">Waiting</div>
+      </article>
+    </div>
+
+    <div class="message" id="message" aria-live="polite">Press SPIN to reveal three different types of Pokémon!</div>
+    <div class="controls">
+      <button id="spinButton" class="primary">SPIN</button>
+      <button id="resetButton" class="secondary" disabled>NEW DRAW</button>
+    </div>
+  </section>
+
+  <section class="selection-panel" id="selectionPanel" hidden>
+    <h2>Choose your partner</h2>
+    <p>Pick one Pokémon for your adventure.</p>
+    <div id="choiceButtons" class="choice-buttons"></div>
+  </section>
+
+  <div class="install-area">
+    <button id="installButton" class="install-button" hidden>INSTALL APP</button>
+    <span id="offlineStatus" role="status">App ready to install on Android</span>
+  </div>
+  <footer>
+    <span id="poolCount">29 Pokémon in the pool</span>
+    <span>Artwork by PokéAPI's public sprite repository.</span>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

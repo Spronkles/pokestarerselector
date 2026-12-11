@@ -1,0 +1,265 @@
+[
+  {
+    "name": "Bulbasaur",
+    "generation": 1,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "dex": 1
+  },
+  {
+    "name": "Charmander",
+    "generation": 1,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "dex": 4
+  },
+  {
+    "name": "Squirtle",
+    "generation": 1,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "dex": 7
+  },
+  {
+    "name": "Chikorita",
+    "generation": 2,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
+    "dex": 152
+  },
+  {
+    "name": "Cyndaquil",
+    "generation": 2,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+    "dex": 155
+  },
+  {
+    "name": "Totodile",
+    "generation": 2,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+    "dex": 158
+  },
+  {
+    "name": "Treecko",
+    "generation": 3,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+    "dex": 252
+  },
+  {
+    "name": "Torchic",
+    "generation": 3,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png",
+    "dex": 255
+  },
+  {
+    "name": "Mudkip",
+    "generation": 3,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+    "dex": 258
+  },
+  {
+    "name": "Turtwig",
+    "generation": 4,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
+    "dex": 387
+  },
+  {
+    "name": "Chimchar",
+    "generation": 4,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+    "dex": 390
+  },
+  {
+    "name": "Piplup",
+    "generation": 4,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
+    "dex": 393
+  },
+  {
+    "name": "Snivy",
+    "generation": 5,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
+    "dex": 495
+  },
+  {
+    "name": "Tepig",
+    "generation": 5,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png",
+    "dex": 498
+  },
+  {
+    "name": "Oshawott",
+    "generation": 5,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png",
+    "dex": 501
+  },
+  {
+    "name": "Chespin",
+    "generation": 6,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+    "dex": 650
+  },
+  {
+    "name": "Fennekin",
+    "generation": 6,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+    "dex": 653
+  },
+  {
+    "name": "Froakie",
+    "generation": 6,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png",
+    "dex": 656
+  },
+  {
+    "name": "Rowlet",
+    "generation": 7,
+    "types": [
+      "Grass",
+      "Flying"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+    "dex": 722
+  },
+  {
+    "name": "Litten",
+    "generation": 7,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png",
+    "dex": 725
+  },
+  {
+    "name": "Popplio",
+    "generation": 7,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/728.png",
+    "dex": 728
+  },
+  {
+    "name": "Grookey",
+    "generation": 8,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/810.png",
+    "dex": 810
+  },
+  {
+    "name": "Scorbunny",
+    "generation": 8,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
+    "dex": 813
+  },
+  {
+    "name": "Sobble",
+    "generation": 8,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
+    "dex": 816
+  },
+  {
+    "name": "Sprigatito",
+    "generation": 9,
+    "types": [
+      "Grass"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
+    "dex": 906
+  },
+  {
+    "name": "Fuecoco",
+    "generation": 9,
+    "types": [
+      "Fire"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
+    "dex": 909
+  },
+  {
+    "name": "Quaxly",
+    "generation": 9,
+    "types": [
+      "Water"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/912.png",
+    "dex": 912
+  },
+  {
+    "name": "Pichu",
+    "generation": 0,
+    "types": [
+      "Electric"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
+    "dex": 172
+  },
+  {
+    "name": "Eevee",
+    "generation": 0,
+    "types": [
+      "Normal"
+    ],
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "dex": 133
+  }
+]

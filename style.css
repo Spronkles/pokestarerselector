@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  --ink: #203044; --muted: #687789; --gold: #e3b44d;
+  --paper: #f7f3e9; --panel: #fffdf8;
+}
+html { min-height: 100%; background: #dce5ef; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100dvh;
+  padding: max(18px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  display: grid; place-items: center;
+  background: radial-gradient(circle at top, #e9eff6 0, #dce5ef 44%, #cbd7e4 100%);
+  color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.app { width: min(100%, 940px); }
+header { text-align: center; margin-bottom: 20px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: .72rem; font-weight: 800; color: #64758a; margin: 0 0 8px; }
+h1 { margin: 0; letter-spacing: .045em; font-size: clamp(1.8rem, 6vw, 3.35rem); line-height: 1; }
+.subtitle { color: var(--muted); margin: 10px 0 0; }
+.machine { background: #172b46; color: white; border-radius: 24px; padding: clamp(13px, 3vw, 30px); box-shadow: 0 18px 45px #253b5540, inset 0 1px #ffffff20; border: 5px solid #233d5d; }
+.slots { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+.slot { min-width: 0; background: var(--paper); color: var(--ink); border-radius: 16px; padding: 12px 8px; text-align: center; border: 3px solid #d8c79f; box-shadow: inset 0 0 0 2px #fff9; transition: border-color .2s, transform .2s, opacity .2s; }
+.slot.spinning { border-color: var(--gold); transform: translateY(-3px); }
+.slot.locked { border-color: #6cbd8d; }
+.slot-label { font-size: .72rem; font-weight: 900; letter-spacing: .12em; color: #748092; }
+.portrait { height: clamp(112px, 25vw, 220px); display: grid; place-items: center; margin: 4px 0; }
+.portrait img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 7px 5px #182b3020); }
+.portrait.no-art { border: 2px dashed #c9c0ac; border-radius: 12px; background: #eee8da; }
+.portrait.no-art::after { content: "ARTWORK\A NOT AVAILABLE"; white-space: pre; color: #8b877d; font-size: .72rem; font-weight: 800; letter-spacing: .08em; line-height: 1.6; }
+.pokemon-name { font-size: clamp(.78rem, 2.6vw, 1.25rem); font-weight: 900; min-height: 1.5em; overflow-wrap: anywhere; }
+.types { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px; min-height: 24px; margin-top: 6px; }
+.type { font-size: clamp(.52rem, 1.7vw, .68rem); font-weight: 800; color: white; padding: 4px 7px; border-radius: 99px; background: #778899; }
+.slot-status { color: #718094; font-size: .72rem; font-weight: 700; margin-top: 8px; }
+.message { text-align: center; min-height: 28px; color: #e5edf7; font-weight: 650; margin: 20px 0 14px; }
+.controls { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+button { border: 0; border-radius: 12px; min-height: 48px; padding: 13px 24px; font: inherit; font-weight: 900; letter-spacing: .06em; cursor: pointer; touch-action: manipulation; transition: transform .15s, opacity .15s; }
+button:hover:not(:disabled) { transform: translateY(-2px); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.primary { background: var(--gold); color: #1e2d40; min-width: 160px; box-shadow: 0 4px 0 #a77c2a; }
+.secondary { background: #e8edf4; color: #253a54; }
+.selection-panel { margin-top: 16px; padding: 20px; background: var(--panel); border-radius: 18px; text-align: center; box-shadow: 0 10px 28px #26394b18; }
+.selection-panel h2 { margin: 0 0 5px; }
+.selection-panel p { margin: 0 0 16px; color: var(--muted); }
+.choice-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.choice-buttons button { background: #e7f0e8; color: #244a32; letter-spacing: 0; }
+.choice-buttons button.chosen { background: #b9e1c5; outline: 3px solid #64a87a; }
+.install-area { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 13px 4px 0; color: #64758a; font-size: .78rem; text-align: center; }
+.install-button { min-height: 40px; padding: 9px 16px; background: #fffdf8; color: #253a54; border: 1px solid #c5d0dd; font-size: .78rem; }
+footer { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 12px 4px 0; color: #64758a; font-size: .72rem; }
+[hidden] { display: none !important; }
+@media (max-width: 390px) {
+  body { padding-left: 8px; padding-right: 8px; }
+  .slots { gap: 6px; }
+  .slot { padding: 8px 4px; border-radius: 11px; }
+  .portrait { height: 104px; }
+  .slot-label { font-size: .58rem; }
+  .slot-status { font-size: .62rem; }
+  .machine { border-width: 4px; padding: 11px 8px; }
+  button { padding-left: 17px; padding-right: 17px; }
+}
+@media (min-width: 700px) { .slots { gap: 14px; } .slot { padding: 13px; } }
